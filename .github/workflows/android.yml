@@ -1,0 +1,18 @@
+name: Build Android app
+on: { workflow_dispatch: {}, push: { branches: [main] } }
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: test -f android/app/google-services.json || { echo "Add android/app/google-services.json first (see START-HERE.md)"; exit 1; }
+      - run: npm ci
+      - run: npm run build
+      - run: chmod +x gradlew && ./gradlew assembleDebug
+        working-directory: android
+      - uses: actions/upload-artifact@v4
+        with: { name: SeeU-apk, path: android/app/build/outputs/apk/debug/app-debug.apk }
