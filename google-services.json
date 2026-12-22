@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "427555746186",
+    "firebase_url": "https://seeu-31e09-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "seeu-31e09",
+    "storage_bucket": "seeu-31e09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427555746186:android:d3537bc1b70f02e21fd873",
+        "android_client_info": {
+          "package_name": "com.seeu.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "427555746186-n459bofmbptl4ip18jsgpgvvukr5uagn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABkYx_gLb1TtHp2rAroTtyxHOgjEn5u8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "427555746186-n459bofmbptl4ip18jsgpgvvukr5uagn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
